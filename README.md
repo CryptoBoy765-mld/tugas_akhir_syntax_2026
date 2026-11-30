@@ -1,8 +1,8 @@
-# Heligman–Pollard Mortality Modeling — Male
+# Heligman–Pollard Mortality Modeling
 
-Python implementation of the eight-parameter **Heligman–Pollard mortality model** using the **GAM 71 Male mortality table**. This repository presents the code used to explore age-specific mortality patterns, estimate model parameters, and construct mortality intervals through Monte Carlo simulation.
+Python implementation of the eight-parameter **Heligman–Pollard mortality model** using the **GAM 71 Mortality Table**. This repository presents the code used to explore age-specific mortality patterns, estimate model parameters, and construct mortality intervals through Monte Carlo simulation.
 
-This is a **code-only, Male-specific** version of an undergraduate actuarial science thesis notebook. Saved execution outputs have been removed.
+This is a **code-only** version of an undergraduate actuarial science thesis notebook. Saved execution outputs have been removed.
 
 ## Overview
 
